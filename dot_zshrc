@@ -157,6 +157,10 @@ POWERLEVEL9K_RIGHT_PROMPT_ELEMENTS=(status time)
 POWERLEVEL9K_PROMPT_ADD_NEWLINE=true
 # source ~/src/osx/powerlevel9k.git/powerlevel9k.zsh-theme
 
+# App Connect
+export ASC_KEY_PATH=~/.appstoreconnect/private_keys/AuthKey_U242N799U2.p8
+export ASC_KEY_ID=U242N799U2
+export ASC_ISSUER_ID=c3c87ee4-b913-43a9-8ac9-44d48c3655ee
 
 function vimchezmoi {
     if chezmoi source-path "$1" 2>/dev/null; then
